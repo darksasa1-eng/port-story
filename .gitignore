@@ -1,0 +1,7 @@
+.cache/
+coverage.out
+*.test
+*.prof
+*.exe
+.env
+.env.*
